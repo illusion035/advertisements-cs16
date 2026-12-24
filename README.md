@@ -1,5 +1,7 @@
 # CS 1.6 Advertisements – AMXX Plugin for HUD and Chat
 
+**English** | [Български](README.bg.md)
+
 Show rotating messages to the players on your Counter-Strike 1.6 server, on the screen (HUD) and in the chat: rules, Discord link, website or the current map. Everything is set in one INI file.
 
 **Free, with the source code (`.sma`) included.**
